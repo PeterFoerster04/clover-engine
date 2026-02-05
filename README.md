@@ -25,10 +25,10 @@ forces, raycasts, and overlaps.
 
 Libraries used:
 
-GLAD & GLFW
-Bullet Physics
-GLM
-STBI
-Assimp
-ImGuizmo
-ImGUI
+GLAD & GLFW;
+Bullet Physics;
+GLM;
+STBI;
+Assimp;
+ImGuizmo;
+ImGUI;
